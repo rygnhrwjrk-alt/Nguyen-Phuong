@@ -1,0 +1,43 @@
+{
+  "esp": {
+    "gamefacade_class": "GameFacade",
+    "player_class": "Player",
+    "player_list_field": "allPlayers",
+    "position_field": "position",
+    "team_field": "team",
+    "health_field": "health",
+    "rotation_field": "rotation",
+    "local_field": "localPlayer",
+    "camera_class": "Camera",
+    "w2s_method": "WorldToScreenPoint"
+  },
+  "aim": {
+    "fov": 120,
+    "smooth": 6
+  },
+  "bones": [
+    { "field": "head" },
+    { "field": "neck" },
+    { "field": "chest" },
+    { "field": "left_hip" },
+    { "field": "left_knee" },
+    { "field": "right_hip" },
+    { "field": "right_knee" }
+  ],
+  "patches": {
+    "vhc":      { "class": "Player", "field": "chipCount",   "dtype": "int",   "on": 9999, "off": 0 },
+    "norecoil": { "class": "Weapon", "field": "recoil",      "dtype": "float", "on": 0.0,  "off": 1.0 },
+    "nospread": { "class": "Weapon", "field": "spread",      "dtype": "float", "on": 0.0,  "off": 1.0 },
+    "speed":    { "class": "Player", "field": "speed",       "dtype": "float", "on": 1.5,  "off": 1.0 },
+    "damage":   { "class": "Weapon", "field": "damage",      "dtype": "float", "on": 999,  "off": 20 },
+    "reload":   { "class": "Weapon", "field": "ammo",        "dtype": "int",   "on": 999,  "off": 30 },
+    "rapid":    { "class": "Weapon", "field": "fireRate",    "dtype": "float", "on": 0.05, "off": 0.1 },
+    "headshot": { "class": "Player", "field": "aimTarget",   "dtype": "int",   "on": 1,    "off": 0 },
+    "nofall":   { "class": "Player", "field": "fallDamage",  "dtype": "float", "on": 0.0,  "off": 1.0 },
+    "jump":     { "class": "Player", "field": "jumpPower",   "dtype": "float", "on": 2.5,  "off": 1.0 },
+    "antistun": { "class": "Player", "field": "stunTime",    "dtype": "float", "on": 0.0,  "off": 1.0 },
+    "fly":      { "class": "Player", "field": "canFly",      "dtype": "bool",  "on": true, "off": false },
+    "noclip":   { "class": "Player", "field": "collision",   "dtype": "int",   "on": 0,    "off": 1 },
+    "antiban":  { "class": "AntiCheat", "field": "enabled",  "dtype": "bool",  "on": false,"off": true }
+  }
+}
