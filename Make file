@@ -1,0 +1,13 @@
+TARGET := iphone:clang:latest:15.0
+ARCHS := arm64
+INSTALL_TARGET_PROCESSES := FreeFire
+
+include $(THEOS)/makefiles/common.mk
+
+TWEAK_NAME := FFAeroMenu
+FFAeroMenu_FILES := Tweak.x Menu.mm ESP.mm
+FFAeroMenu_CFLAGS := -fobjc-arc -O2 -Wall -Wno-unused-function
+FFAeroMenu_FRAMEWORKS := UIKit Foundation QuartzCore
+FFAeroMenu_LIBRARIES := substrate
+
+include $(THEOS_MAKE_PATH)/tweak.mk
